@@ -1,0 +1,21 @@
+Industrial Equipment Troubleshooting Guide
+
+Conveyor Belt Problems:
+
+1. If the conveyor belt vibrates, inspect belt tension.
+2. Check roller alignment.
+3. Inspect bearings and moving components.
+4. Check for unusual noises during operation.
+
+Motor Problems:
+
+1. Check motor connections.
+2. Inspect for overheating.
+3. Check for unusual vibrations.
+
+Sensor Problems:
+
+1. Inspect sensor connections.
+2. Check sensor alignment.
+3. Verify sensor readings.
+4. Check calibration when readings are incorrect.

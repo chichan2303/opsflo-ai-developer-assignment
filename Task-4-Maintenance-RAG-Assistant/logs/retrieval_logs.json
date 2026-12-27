@@ -1,0 +1,68 @@
+[
+    {
+        "timestamp": "2026-12-27T19:51:44.847073",
+        "user_query": "Why is the conveyor belt vibrating?",
+        "retrieved_chunks": [
+            {
+                "content": "Industrial Equipment Troubleshooting Guide\n\nConveyor Belt Problems:\n\n1. If the conveyor belt vibrates, inspect belt tension.\n2. Check roller alignment.\n3. Inspect bearings and moving components.\n4. Check for unusual noises during operation.\n\nMotor Problems:",
+                "source": "troubleshooting.txt",
+                "score": 0.5052130222320557
+            },
+            {
+                "content": "Machine: Industrial Conveyor Belt\n\nMaintenance Instructions:\n\n1. Inspect belt tension regularly.\n2. Check for unusual vibration.\n3. Inspect roller alignment.\n4. Lubricate moving components as required.\n5. Stop equipment before performing repairs.\n6. Check belt condition for visible wear and damage.",
+                "source": "maintenance_manual.txt",
+                "score": 0.5852493643760681
+            },
+            {
+                "content": "Motor Problems:\n\n1. Check motor connections.\n2. Inspect for overheating.\n3. Check for unusual vibrations.\n\nSensor Problems:\n\n1. Inspect sensor connections.\n2. Check sensor alignment.\n3. Verify sensor readings.\n4. Check calibration when readings are incorrect.",
+                "source": "troubleshooting.txt",
+                "score": 0.7052962183952332
+            }
+        ],
+        "generated_answer": "Based on the provided context, if the conveyor belt is vibrating, you should:\n\n1. Inspect belt tension.\n2. Check roller alignment.\n3. Inspect bearings and moving components.\n4. Check for unusual noises during operation."
+    },
+    {
+        "timestamp": "2026-12-27T19:52:43.791367",
+        "user_query": "Why is the conveyor belt vibrating?",
+        "retrieved_chunks": [
+            {
+                "content": "Industrial Equipment Troubleshooting Guide\n\nConveyor Belt Problems:\n\n1. If the conveyor belt vibrates, inspect belt tension.\n2. Check roller alignment.\n3. Inspect bearings and moving components.\n4. Check for unusual noises during operation.\n\nMotor Problems:",
+                "source": "troubleshooting.txt",
+                "score": 0.5052130222320557
+            },
+            {
+                "content": "Machine: Industrial Conveyor Belt\n\nMaintenance Instructions:\n\n1. Inspect belt tension regularly.\n2. Check for unusual vibration.\n3. Inspect roller alignment.\n4. Lubricate moving components as required.\n5. Stop equipment before performing repairs.\n6. Check belt condition for visible wear and damage.",
+                "source": "maintenance_manual.txt",
+                "score": 0.5852493643760681
+            },
+            {
+                "content": "Motor Problems:\n\n1. Check motor connections.\n2. Inspect for overheating.\n3. Check for unusual vibrations.\n\nSensor Problems:\n\n1. Inspect sensor connections.\n2. Check sensor alignment.\n3. Verify sensor readings.\n4. Check calibration when readings are incorrect.",
+                "source": "troubleshooting.txt",
+                "score": 0.7052962183952332
+            }
+        ],
+        "generated_answer": "Based on the provided context, if the conveyor belt is vibrating, you should:\n\n1. Inspect belt tension.\n2. Check roller alignment.\n3. Inspect bearings and moving components.\n4. Check for unusual noises during operation."
+    },
+    {
+        "timestamp": "2026-12-27T19:53:56.382999",
+        "user_query": "How frequently should components be inspected?",
+        "retrieved_chunks": [
+            {
+                "content": "5. Only trained personnel should perform repairs.\n6. Verify that equipment is safe before restarting.",
+                "source": "machine_safety.txt",
+                "score": 0.6319656372070312
+            },
+            {
+                "content": "Machine: Industrial Conveyor Belt\n\nMaintenance Instructions:\n\n1. Inspect belt tension regularly.\n2. Check for unusual vibration.\n3. Inspect roller alignment.\n4. Lubricate moving components as required.\n5. Stop equipment before performing repairs.\n6. Check belt condition for visible wear and damage.",
+                "source": "maintenance_manual.txt",
+                "score": 0.6334851980209351
+            },
+            {
+                "content": "1. Stop equipment before performing maintenance.\n2. Disconnect the power supply before electrical repairs.\n3. Wear appropriate personal protective equipment.\n4. Never touch moving machine components.\n5. Only trained personnel should perform repairs.",
+                "source": "machine_safety.txt",
+                "score": 0.6827468276023865
+            }
+        ],
+        "generated_answer": "Based on the provided context, belt tension should be inspected regularly (\"Inspect belt tension regularly\"). For other components, the context does not specify a precise frequency other than stating to inspect roller alignment and check the belt condition for visible wear and damage. Therefore, sufficient information is unavailable regarding the exact frequency for inspecting all components."
+    }
+]

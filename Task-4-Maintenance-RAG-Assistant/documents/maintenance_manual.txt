@@ -1,0 +1,10 @@
+Machine: Industrial Conveyor Belt
+
+Maintenance Instructions:
+
+1. Inspect belt tension regularly.
+2. Check for unusual vibration.
+3. Inspect roller alignment.
+4. Lubricate moving components as required.
+5. Stop equipment before performing repairs.
+6. Check belt condition for visible wear and damage.

@@ -1,0 +1,8 @@
+Industrial Machine Safety Instructions
+
+1. Stop equipment before performing maintenance.
+2. Disconnect the power supply before electrical repairs.
+3. Wear appropriate personal protective equipment.
+4. Never touch moving machine components.
+5. Only trained personnel should perform repairs.
+6. Verify that equipment is safe before restarting.
